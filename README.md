@@ -1,0 +1,1 @@
+Chatbot: A simple and customizable chatbot project built for learning, experimentation, and real-world use cases. This repository demonstrates how to build and deploy a chatbot that can interact with users, handle intents, and be extended with APIs or machine learning models.
